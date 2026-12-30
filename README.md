@@ -1,6 +1,6 @@
-<img src="icon0.png" width="120" align="right" alt="">
+<p align="center"><img src="icon0.png" width="128" alt=""></p>
 
-# ps5-surround-test
+<h1 align="center">ps5-surround-test</h1>
 
 A surround sound test for a jailbroken PS5. Pick a speaker, press Cross, and **only that speaker** plays for one second. It shows at once whether every speaker works, is wired to the right place, and really gets its own sound.
 
